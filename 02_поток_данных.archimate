@@ -1,130 +1,129 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="can_data_flow" id="id-18dba96cd9104d3ca16dc564ecd4a40d" version="5.0.0">
-  <folder name="Strategy" id="id-a150c0948e9442c487b8aae1103270df" type="strategy"/>
-  <folder name="Business" id="id-01074db28bba46f2a164e1e134763515" type="business">
-    <element xsi:type="archimate:BusinessRole" name="Роли дилера" id="id-5fb9031975004c1c8de015e5a41d96a8"/>
+<?xml version='1.0' encoding='UTF-8'?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="can_data_flow" id="id-34a11876381843959019919b45716c27" version="5.0.0">
+  <folder name="Strategy" id="id-f5ba631c155a4f3ebb4e047444dded39" type="strategy"/>
+  <folder name="Business" id="id-17b712b129664d3988fc90de9ac05876" type="business">
+    <element xsi:type="archimate:BusinessRole" name="Роли дилера" id="id-729ea3b3804e4cb8a4f3131997776aef"/>
   </folder>
-  <folder name="Application" id="id-2f34b0e8ea1b4114ac994c841c987462" type="application">
-    <element xsi:type="archimate:ApplicationComponent" name="Бортовой терминал (edge-агент)" id="id-263235f6bfda40558bd21b5a34d119e7"/>
-    <element xsi:type="archimate:ApplicationComponent" name="Шлюз приема данных" id="id-ce52b06cdd73452b929bc65a2a99520a"/>
-    <element xsi:type="archimate:ApplicationComponent" name="OEM-системы (CAT / Komatsu / Volvo)" id="id-e04449648e8b473a9f5a2b35b34d9793"/>
-    <element xsi:type="archimate:ApplicationComponent" name="OEM-коннектор (ISO 15143-3 / AEMP 2.0)" id="id-67148cd32c984695bc1d970f2423b386"/>
-    <element xsi:type="archimate:ApplicationComponent" name="Нормализация" id="id-fccbf04d75f2457dbb3467daa211d2e4"/>
-    <element xsi:type="archimate:ApplicationComponent" name="Хранилище данных" id="id-8217f72660454a6887d1bb033a9ec142"/>
-    <element xsi:type="archimate:DataObject" name="Типы хранимых данных" id="id-af475ff5da234bfe80d138c201d6bbce"/>
-    <element xsi:type="archimate:DataObject" id="id-32e6ce5110374491a09e32d4a046502f"/>
-    <element xsi:type="archimate:ApplicationService" name="raw - сырые данные" id="id-58765fd4167946ccbdab31e6be1b1e2b"/>
-    <element xsi:type="archimate:ApplicationService" name="curated - предобработанные данные" id="id-8e1976dcf67443c5ab8f295546e4950d"/>
-    <element xsi:type="archimate:ApplicationService" name="mart - показатели и витрины" id="id-ddcbe6c72565419b886c1ddd3a91f36f"/>
-    <element xsi:type="archimate:ApplicationComponent" name="Аналитический движок" id="id-49def290f88d4e79afdc7c39f76a4209"/>
-    <element xsi:type="archimate:ApplicationComponent" name="API-интеграция" id="id-3893ee31c46b49c58869da71b9b1e1f4"/>
-    <element xsi:type="archimate:ApplicationComponent" name="Движок правил и алертинга" id="id-789f1447848542bba363104f2c379d54"/>
-    <element xsi:type="archimate:ApplicationComponent" name="Отчетность и визуализация" id="id-c349f37ae5bc4c6cb61db6787e768462"/>
-    <element xsi:type="archimate:ApplicationComponent" name="CRM / Кли ентские системы" id="id-9788f5008c5b4bd6bf2eee2d2c3e6324"/>
-    <element xsi:type="archimate:ApplicationComponent" name="Провайдеры уведомлений" id="id-5e9cb6267bca4ad28c413809fdc150da"/>
-    <element xsi:type="archimate:ApplicationComponent" name="Роли дилера" id="id-64464f683cd447108a8f047324c5a078"/>
+  <folder name="Application" id="id-617df707312546b6828bb477b603b7b9" type="application">
+    <element xsi:type="archimate:ApplicationComponent" name="Бортовой терминал (edge-агент)" id="id-5987c15669dd4a7089eba068f9768413"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Шлюз приёма данных (приёмка: очередь и staging)" id="id-64fc7186d3bc4835ad5e23779f5a8cbf"/>
+    <element xsi:type="archimate:ApplicationComponent" name="OEM-системы (CAT / Komatsu / Volvo)" id="id-f2eff29b3ea34bd69a93377fcd33a6a9"/>
+    <element xsi:type="archimate:ApplicationComponent" name="OEM-коннектор (ISO 15143-3 / AEMP 2.0)" id="id-72b66d3fed0247a19f0aa55fb3ac9c3f"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Нормализация (единая модель данных)" id="id-1ac629faa9cf4dd3915602f87196fb20"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Хранилище данных (DWH)" id="id-108ca60bb8c2487385f78c4605e90a60"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Аналитический движок" id="id-e655b4bb2bd642e4b75de97133ac4845"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Движок правил (пакетные проверки и дайджесты)" id="id-f4ec853096f84efdb05475eb2e40a455"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Отчётность и визуализация" id="id-8fbdf21c726a47fe94ccc44e5e37304a"/>
+    <element xsi:type="archimate:ApplicationComponent" name="API-интеграция (REST/JSON)" id="id-6674d33af023429bb4ebfeda683f1a14"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Каналы уведомлений (e-mail / Telegram / SMS / push)" id="id-869dc99da5a04b3a9e130050269c0e6c"/>
+    <element xsi:type="archimate:ApplicationComponent" name="CRM / клиентские системы" id="id-13cbf608e3254e178099b83d7444570d"/>
+    <element xsi:type="archimate:DataObject" name="RAW — пакеты до обработки" id="id-b1c6c597c0c041609d697ecaf457d255"/>
+    <element xsi:type="archimate:DataObject" name="CURATED — данные в единой модели" id="id-1e694402e19940339243e1d4c76c1856"/>
+    <element xsi:type="archimate:DataObject" name="MART — витрины показателей" id="id-5bdf540ab216410ba09cdc8071ada898"/>
   </folder>
-  <folder name="Technology &amp; Physical" id="id-e4b5e2ad1f914e19b8965f588a3c98a7" type="technology">
-    <element xsi:type="archimate:Node" name="CAN-шина / ЭБУ (J1939, FMS, proprietary)" id="id-19649a17b6e047bb8aa178679de740a1"/>
+  <folder name="Technology &amp; Physical" id="id-6ffcddb2291b449cb8f769ce97372439" type="technology">
+    <element xsi:type="archimate:Node" name="CAN-шина / ЭБУ (J1939, FMS, proprietary)" id="id-967bcff6f413425098d78f334b616700"/>
   </folder>
-  <folder name="Motivation" id="id-33ce158dcd904b98af8fda09b97a2644" type="motivation"/>
-  <folder name="Implementation &amp; Migration" id="id-9633f49e901a4ed1abd639868fcad6b9" type="implementation_migration"/>
-  <folder name="Other" id="id-897115ba0e8e4e48b2e891f7303cb1c3" type="other"/>
-  <folder name="Relations" id="id-d635ed7ecc9f44a39ef9adcd0c25768a" type="relations">
-    <element xsi:type="archimate:RealizationRelationship" name="CAN-кадры" id="id-167fee4b7df843e28599db9d5c18ae7f" source="id-19649a17b6e047bb8aa178679de740a1" target="id-263235f6bfda40558bd21b5a34d119e7"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Пакет" id="id-216163bbab3640fe984ef0d1199d7503" source="id-263235f6bfda40558bd21b5a34d119e7" target="id-ce52b06cdd73452b929bc65a2a99520a"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Телематические данные" id="id-7d9b9be26661471ba86b8b041d9ba9e2" source="id-e04449648e8b473a9f5a2b35b34d9793" target="id-67148cd32c984695bc1d970f2423b386"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Принятые пакеты" id="id-a9e52b42ab294f04b8bb66a5b7dce49a" source="id-ce52b06cdd73452b929bc65a2a99520a" target="id-fccbf04d75f2457dbb3467daa211d2e4"/>
-    <element xsi:type="archimate:RealizationRelationship" name="OEM-данные" id="id-0ef92ba8aac2449bb33c1f0feaa63125" source="id-67148cd32c984695bc1d970f2423b386" target="id-fccbf04d75f2457dbb3467daa211d2e4"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Данные от контроллеров (raw, curated)" id="id-53fe5b94d32d49a8a84360e9b40079ec" source="id-fccbf04d75f2457dbb3467daa211d2e4" target="id-8217f72660454a6887d1bb033a9ec142"/>
-    <element xsi:type="archimate:AccessRelationship" name="Данные" id="id-3838c61b7231495e933f49d61ef129f7" source="id-8217f72660454a6887d1bb033a9ec142" target="id-af475ff5da234bfe80d138c201d6bbce"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Данные для анализа" id="id-22b0cd1584864e1fae5ef11e37d299e3" source="id-8217f72660454a6887d1bb033a9ec142" target="id-49def290f88d4e79afdc7c39f76a4209"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Витрины" id="id-1fe0d22084d74a8badf55d25996ddd56" source="id-8217f72660454a6887d1bb033a9ec142" target="id-789f1447848542bba363104f2c379d54"/>
-    <element xsi:type="archimate:SpecializationRelationship" id="id-843a51bda0644e119323ddab4c79d495" source="id-8217f72660454a6887d1bb033a9ec142" target="id-3893ee31c46b49c58869da71b9b1e1f4"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Данные для API" id="id-f94dd266ac9e44e2adb977b95058b6bb" source="id-8217f72660454a6887d1bb033a9ec142" target="id-3893ee31c46b49c58869da71b9b1e1f4"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Показатели" id="id-ef3c8c6c4d004a23b495a72d78a58933" source="id-49def290f88d4e79afdc7c39f76a4209" target="id-c349f37ae5bc4c6cb61db6787e768462"/>
-    <element xsi:type="archimate:RealizationRelationship" name="API данные системы" id="id-33168adfb56c4e09b9ac5489044ce841" source="id-3893ee31c46b49c58869da71b9b1e1f4" target="id-9788f5008c5b4bd6bf2eee2d2c3e6324"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Алерты" id="id-65369a93b73e4eeda792c3c5a757e289" source="id-789f1447848542bba363104f2c379d54" target="id-5e9cb6267bca4ad28c413809fdc150da"/>
-    <element xsi:type="archimate:RealizationRelationship" name="События" id="id-f9991a24c2fd41c7aaf311a4cf542c83" source="id-789f1447848542bba363104f2c379d54" target="id-c349f37ae5bc4c6cb61db6787e768462"/>
-    <element xsi:type="archimate:FlowRelationship" name="Отчеты" id="id-b2ea8408e8f946e1af60afd45674f1a2" source="id-c349f37ae5bc4c6cb61db6787e768462" target="id-5fb9031975004c1c8de015e5a41d96a8"/>
-    <element xsi:type="archimate:RealizationRelationship" name="Аналитические данные (mart)" id="id-65452d2cef964a798201c2ba69e26d8b" source="id-49def290f88d4e79afdc7c39f76a4209" target="id-8217f72660454a6887d1bb033a9ec142"/>
+  <folder name="Motivation" id="id-9dc5547b92f64238bcebc1e2d387dd17" type="motivation"/>
+  <folder name="Implementation &amp; Migration" id="id-df45797f1f9243a2b914027206fd8ecf" type="implementation_migration"/>
+  <folder name="Other" id="id-378112f686d142cea523fd7384f0e332" type="other"/>
+  <folder name="Relations" id="id-75f8ce69f77c48abafaa5c03b9caa24b" type="relations">
+    <element xsi:type="archimate:FlowRelationship" id="id-9a3b06f809924248b5c14a6a9efc6e55" name="CAN: J1939 / FMS / proprietary" source="id-967bcff6f413425098d78f334b616700" target="id-5987c15669dd4a7089eba068f9768413"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-5527b3bc99804d929a6582ea599bd44d" name="Телеметрия; критические события — внеочередными пакетами" source="id-5987c15669dd4a7089eba068f9768413" target="id-64fc7186d3bc4835ad5e23779f5a8cbf"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-da18715ae8eb4d42b29cf8ea9ed3469e" name="AEMP 2.0, опрос по расписанию (задержка зависит от OEM)" source="id-f2eff29b3ea34bd69a93377fcd33a6a9" target="id-72b66d3fed0247a19f0aa55fb3ac9c3f"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-cdb1bf7c8da044c5a6169250eabbedc0" name="Данные OEM" source="id-72b66d3fed0247a19f0aa55fb3ac9c3f" target="id-64fc7186d3bc4835ad5e23779f5a8cbf"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-bf1260db4b114069be0c145e12ead128" name="Срочные уведомления по текущим значениям (мимо DWH)" source="id-64fc7186d3bc4835ad5e23779f5a8cbf" target="id-869dc99da5a04b3a9e130050269c0e6c"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-941762663e6449cfad1dbf47d9b8ef6a" name="Принятые пакеты (для загрузки в DWH)" source="id-64fc7186d3bc4835ad5e23779f5a8cbf" target="id-1ac629faa9cf4dd3915602f87196fb20"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-6fdc6e15c62143068f3f6d643bb83815" name="Эпизоды и события пакетных проверок" source="id-f4ec853096f84efdb05475eb2e40a455" target="id-8fbdf21c726a47fe94ccc44e5e37304a"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-dd8579e45c134a2ebfe94d349af02315" name="Отчёты и дашборды" source="id-8fbdf21c726a47fe94ccc44e5e37304a" target="id-729ea3b3804e4cb8a4f3131997776aef"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-b825f16044534fe4b4f3539ad6ada44e" name="REST/JSON" source="id-6674d33af023429bb4ebfeda683f1a14" target="id-13cbf608e3254e178099b83d7444570d"/>
+    <element xsi:type="archimate:FlowRelationship" id="id-bd5db5365d6a4c8b9392e49b4f4e14d4" name="Пакетные уведомления и дайджесты (по расписанию, не срочные)" source="id-f4ec853096f84efdb05475eb2e40a455" target="id-869dc99da5a04b3a9e130050269c0e6c"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-2213843861464c77892d11f3336023b6" name="write raw (пакеты до обработки)" source="id-64fc7186d3bc4835ad5e23779f5a8cbf" target="id-b1c6c597c0c041609d697ecaf457d255" access="Write"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-ad14b236d8394a5eb5988c473957ebe9" name="read raw (повторная обработка)" source="id-1ac629faa9cf4dd3915602f87196fb20" target="id-b1c6c597c0c041609d697ecaf457d255" access="Read"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-3765d45a2a4247ab978080faca8a7dee" name="write curated" source="id-1ac629faa9cf4dd3915602f87196fb20" target="id-1e694402e19940339243e1d4c76c1856" access="Write"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-3ebf9505646c4574ba49d8bb6c35d1cb" name="read curated" source="id-e655b4bb2bd642e4b75de97133ac4845" target="id-1e694402e19940339243e1d4c76c1856" access="Read"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-89dc30f7e8234cf2a445aaf2ef345700" name="read curated (пакетные проверки)" source="id-f4ec853096f84efdb05475eb2e40a455" target="id-1e694402e19940339243e1d4c76c1856" access="Read"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-dae66c62512743d5aa11ef9425f32e68" name="write mart" source="id-e655b4bb2bd642e4b75de97133ac4845" target="id-5bdf540ab216410ba09cdc8071ada898" access="Write"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-01dda1d5e903420a8f6f7595ef0c34cc" name="read mart" source="id-8fbdf21c726a47fe94ccc44e5e37304a" target="id-5bdf540ab216410ba09cdc8071ada898" access="Read"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-f23f44ca8a3a43c488933747010e9ff0" name="read mart" source="id-6674d33af023429bb4ebfeda683f1a14" target="id-5bdf540ab216410ba09cdc8071ada898" access="Read"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-e24321456677467786ac96fa58e36f67" source="id-b1c6c597c0c041609d697ecaf457d255" target="id-108ca60bb8c2487385f78c4605e90a60"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-711ef443e2fc4acf858459e416861b4b" source="id-1e694402e19940339243e1d4c76c1856" target="id-108ca60bb8c2487385f78c4605e90a60"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-cb2c5e796866441da5c9960e024c46d3" source="id-5bdf540ab216410ba09cdc8071ada898" target="id-108ca60bb8c2487385f78c4605e90a60"/>
   </folder>
-  <folder name="Views" id="id-239f126793cc431c954a0d53fd6439fc" type="diagrams">
-    <element xsi:type="archimate:ArchimateDiagramModel" name="Отчеты" id="id-730968a38697487fab373399e9228d32">
-      <child xsi:type="archimate:DiagramObject" id="id-529bc25dafdc4a4f9a79c54ebad2205f" archimateElement="id-19649a17b6e047bb8aa178679de740a1">
-        <bounds x="38" y="157" width="120" height="55"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-18528feb0b5e411681bd86edef2d1309" source="id-529bc25dafdc4a4f9a79c54ebad2205f" target="id-4150d942fd6d46e9b225d1eea10d6212" archimateRelationship="id-167fee4b7df843e28599db9d5c18ae7f"/>
+  <folder name="Views" id="id-758aa5c961244715ad58312f1b3d1e6f" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Схема B — потоки данных" id="id-e333254cdfda4a60a058fb3683c5852e">
+      <documentation>Схема B — потоки данных. RAW пишет приёмка (шлюз приёма), CURATED — нормализация, MART — аналитический движок. Срочные уведомления формирует шлюз и отправляет напрямую в каналы, минуя DWH; движок правил читает CURATED и выполняет пакетные проверки (эпизоды, дайджесты); витрину MART для уведомлений никто не читает. OEM-ветка идёт через шлюз и опрашивается по расписанию (AEMP 2.0).</documentation>
+      <child xsi:type="archimate:DiagramObject" id="id-34f2b81bd4344611b08cddc8019eb50b" archimateElement="id-869dc99da5a04b3a9e130050269c0e6c">
+        <bounds x="440" y="40" width="190" height="55"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-4150d942fd6d46e9b225d1eea10d6212" targetConnections="id-18528feb0b5e411681bd86edef2d1309" archimateElement="id-263235f6bfda40558bd21b5a34d119e7">
-        <bounds x="275" y="157" width="120" height="55"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-ade058e8e4114957a6dc7b57f136153d" source="id-4150d942fd6d46e9b225d1eea10d6212" target="id-9ac4b617b3f14f24ad92db1047638906" archimateRelationship="id-216163bbab3640fe984ef0d1199d7503"/>
+      <child xsi:type="archimate:DiagramObject" id="id-d08051a865b8461d8cec662e9c6d19c2" archimateElement="id-967bcff6f413425098d78f334b616700">
+        <bounds x="40" y="160" width="170" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-f21a48d00a3a4901b0f5dc829663f7af" source="id-d08051a865b8461d8cec662e9c6d19c2" target="id-db035b51c7cf4e1bbc41aa4e08adba5a" archimateRelationship="id-9a3b06f809924248b5c14a6a9efc6e55" name="CAN: J1939 / FMS / proprietary"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-9ac4b617b3f14f24ad92db1047638906" targetConnections="id-ade058e8e4114957a6dc7b57f136153d" archimateElement="id-ce52b06cdd73452b929bc65a2a99520a">
-        <bounds x="581" y="157" width="120" height="55"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-f6dbd89263294db3ae587f60fe86cba3" source="id-9ac4b617b3f14f24ad92db1047638906" target="id-fdac5c545e694580b224695465c761d9" archimateRelationship="id-a9e52b42ab294f04b8bb66a5b7dce49a"/>
+      <child xsi:type="archimate:DiagramObject" id="id-db035b51c7cf4e1bbc41aa4e08adba5a" archimateElement="id-5987c15669dd4a7089eba068f9768413">
+        <bounds x="240" y="160" width="170" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-3ceb6f401d7040d99b08230187b30a6a" source="id-db035b51c7cf4e1bbc41aa4e08adba5a" target="id-479b21eab80446669398ecc97e7822ac" archimateRelationship="id-5527b3bc99804d929a6582ea599bd44d" name="Телеметрия; критические события — внеочередными пакетами"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-6ef05bb941314873baba222414aa7488" archimateElement="id-e04449648e8b473a9f5a2b35b34d9793">
-        <bounds x="275" y="253" width="120" height="87"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-27a77b51f28640fe8675be5b84d74759" source="id-6ef05bb941314873baba222414aa7488" target="id-6635648e53ee4ba3b329bfd08e95ca4f" archimateRelationship="id-7d9b9be26661471ba86b8b041d9ba9e2"/>
+      <child xsi:type="archimate:DiagramObject" id="id-479b21eab80446669398ecc97e7822ac" archimateElement="id-64fc7186d3bc4835ad5e23779f5a8cbf">
+        <bounds x="440" y="160" width="190" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-24135d6a873d4d83b68969a9b7d02cee" source="id-479b21eab80446669398ecc97e7822ac" target="id-34f2b81bd4344611b08cddc8019eb50b" archimateRelationship="id-bf1260db4b114069be0c145e12ead128" name="Срочные уведомления по текущим значениям (мимо DWH)"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-c5bffa49e66e4c1094217068cb31c00a" source="id-479b21eab80446669398ecc97e7822ac" target="id-7a251eb028d249149896ce9f1467f760" archimateRelationship="id-941762663e6449cfad1dbf47d9b8ef6a" name="Принятые пакеты (для загрузки в DWH)"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-af27b6408d654583889b416c9a646d97" source="id-479b21eab80446669398ecc97e7822ac" target="id-65cd4db921ed4d80a23a83277ba09a09" archimateRelationship="id-2213843861464c77892d11f3336023b6" name="write raw (пакеты до обработки)"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-6635648e53ee4ba3b329bfd08e95ca4f" targetConnections="id-27a77b51f28640fe8675be5b84d74759" archimateElement="id-67148cd32c984695bc1d970f2423b386">
-        <bounds x="581" y="253" width="120" height="87"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-ceecab3cc1cd4fe3aaa0a27bd4b04ab1" source="id-6635648e53ee4ba3b329bfd08e95ca4f" target="id-fdac5c545e694580b224695465c761d9" archimateRelationship="id-0ef92ba8aac2449bb33c1f0feaa63125"/>
+      <child xsi:type="archimate:DiagramObject" id="id-c7b17c8d066d49789637667b2f6d2de2" archimateElement="id-f2eff29b3ea34bd69a93377fcd33a6a9">
+        <bounds x="240" y="300" width="170" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-066e92cac1e1480380c38e93256d474c" source="id-c7b17c8d066d49789637667b2f6d2de2" target="id-7a5b79b099604052883be6013cb0a1a2" archimateRelationship="id-da18715ae8eb4d42b29cf8ea9ed3469e" name="AEMP 2.0, опрос по расписанию (задержка зависит от OEM)"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-fdac5c545e694580b224695465c761d9" targetConnections="id-f6dbd89263294db3ae587f60fe86cba3 id-ceecab3cc1cd4fe3aaa0a27bd4b04ab1" archimateElement="id-fccbf04d75f2457dbb3467daa211d2e4">
-        <bounds x="847" y="199" width="120" height="65"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-c85f04fd8bb84131bb5e6d3946b67012" source="id-fdac5c545e694580b224695465c761d9" target="id-a2d478e65c844c2a929f62beb6b29158" archimateRelationship="id-53fe5b94d32d49a8a84360e9b40079ec"/>
+      <child xsi:type="archimate:DiagramObject" id="id-7a5b79b099604052883be6013cb0a1a2" archimateElement="id-72b66d3fed0247a19f0aa55fb3ac9c3f">
+        <bounds x="440" y="300" width="190" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-4cd51eac2417462899fe86dd445bc8e7" source="id-7a5b79b099604052883be6013cb0a1a2" target="id-479b21eab80446669398ecc97e7822ac" archimateRelationship="id-cdb1bf7c8da044c5a6169250eabbedc0" name="Данные OEM"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-a2d478e65c844c2a929f62beb6b29158" targetConnections="id-c85f04fd8bb84131bb5e6d3946b67012 id-2e7ef885fd16449f98733467e7bacc91" archimateElement="id-8217f72660454a6887d1bb033a9ec142">
-        <bounds x="1241" y="199" width="120" height="65"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-295442160f404c32977055238abc0a38" source="id-a2d478e65c844c2a929f62beb6b29158" target="id-ad31701d623b4eefa3f904aa213bfd46" archimateRelationship="id-3838c61b7231495e933f49d61ef129f7"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-ea3338c16fa940859474742f428b02d9" source="id-a2d478e65c844c2a929f62beb6b29158" target="id-da2c2bb4c89748cf85fc73fc09410f0d" archimateRelationship="id-1fe0d22084d74a8badf55d25996ddd56">
-          <bendpoint startX="184" startY="1" endX="-96" endY="4"/>
-          <bendpoint startX="110" startY="2" endX="-170" endY="5"/>
-        </sourceConnection>
-        <sourceConnection xsi:type="archimate:Connection" id="id-b147b1d23d534f29a9a2da5902fa1c48" source="id-a2d478e65c844c2a929f62beb6b29158" target="id-8b7a857f5d3946e89ad0ece1b1c8f2a3" archimateRelationship="id-22b0cd1584864e1fae5ef11e37d299e3"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-f11a35a3fc2442279c3f13b2f226ac98" source="id-a2d478e65c844c2a929f62beb6b29158" target="id-62f21cc5513f45e59c19e886efb934ee" archimateRelationship="id-f94dd266ac9e44e2adb977b95058b6bb"/>
+      <child xsi:type="archimate:DiagramObject" id="id-7a251eb028d249149896ce9f1467f760" archimateElement="id-1ac629faa9cf4dd3915602f87196fb20">
+        <bounds x="660" y="160" width="190" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-89826796c77c45a9ab6d12b7ac72adfb" source="id-7a251eb028d249149896ce9f1467f760" target="id-65cd4db921ed4d80a23a83277ba09a09" archimateRelationship="id-ad14b236d8394a5eb5988c473957ebe9" name="read raw (повторная обработка)"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-998f42cbcb1f4d2999a83b91acdbc12f" source="id-7a251eb028d249149896ce9f1467f760" target="id-63c877cdf3694271ae829236359b3e02" archimateRelationship="id-3765d45a2a4247ab978080faca8a7dee" name="write curated"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-ad31701d623b4eefa3f904aa213bfd46" targetConnections="id-295442160f404c32977055238abc0a38" archimateElement="id-af475ff5da234bfe80d138c201d6bbce">
-        <bounds x="1141" y="385" width="314" height="154"/>
-        <child xsi:type="archimate:DiagramObject" id="id-9899fea8c3ae4b9f98239938c9d7f7ec" archimateElement="id-58765fd4167946ccbdab31e6be1b1e2b">
-          <bounds x="12" y="33" width="93" height="103"/>
-        </child>
-        <child xsi:type="archimate:DiagramObject" id="id-c064b3b86614439fa0cff35cf724bd73" archimateElement="id-8e1976dcf67443c5ab8f295546e4950d">
-          <bounds x="113" y="33" width="93" height="104"/>
-        </child>
-        <child xsi:type="archimate:DiagramObject" id="id-237a87d056e14ea299f0e394c0f57b72" archimateElement="id-ddcbe6c72565419b886c1ddd3a91f36f">
-          <bounds x="212" y="33" width="93" height="103"/>
-        </child>
+      <child xsi:type="archimate:DiagramObject" id="id-aa0f17f3136c4ff4ad3835668911f37a" archimateElement="id-108ca60bb8c2487385f78c4605e90a60">
+        <bounds x="880" y="160" width="170" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-0c6d2bf3bcee40db864aeb66d616f031" source="id-aa0f17f3136c4ff4ad3835668911f37a" target="id-65cd4db921ed4d80a23a83277ba09a09" archimateRelationship="id-e24321456677467786ac96fa58e36f67"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-29bd3c45b33a43baa72353552610925a" source="id-aa0f17f3136c4ff4ad3835668911f37a" target="id-63c877cdf3694271ae829236359b3e02" archimateRelationship="id-711ef443e2fc4acf858459e416861b4b"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-8976386097e54ce5afca42aa82160816" source="id-aa0f17f3136c4ff4ad3835668911f37a" target="id-fcc8fb61d38047f0af744d40b4211010" archimateRelationship="id-cb2c5e796866441da5c9960e024c46d3"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-8b7a857f5d3946e89ad0ece1b1c8f2a3" targetConnections="id-b147b1d23d534f29a9a2da5902fa1c48" archimateElement="id-49def290f88d4e79afdc7c39f76a4209">
-        <bounds x="1427" y="106" width="120" height="65"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-ebdc79283fa64eff8544d05cade5ae1e" source="id-8b7a857f5d3946e89ad0ece1b1c8f2a3" target="id-dd416d2a293148d693dfc6c04209c780" archimateRelationship="id-ef3c8c6c4d004a23b495a72d78a58933"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-2e7ef885fd16449f98733467e7bacc91" source="id-8b7a857f5d3946e89ad0ece1b1c8f2a3" target="id-a2d478e65c844c2a929f62beb6b29158" archimateRelationship="id-65452d2cef964a798201c2ba69e26d8b">
-          <bendpoint startX="-279" startY="3" endX="1" endY="-90"/>
-        </sourceConnection>
+      <child xsi:type="archimate:DiagramObject" id="id-039a45b639c242e0aaf0bad29e5457ae" archimateElement="id-e655b4bb2bd642e4b75de97133ac4845">
+        <bounds x="880" y="40" width="170" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-b596fa371fe84a74b956586f8bf97396" source="id-039a45b639c242e0aaf0bad29e5457ae" target="id-63c877cdf3694271ae829236359b3e02" archimateRelationship="id-3ebf9505646c4574ba49d8bb6c35d1cb" name="read curated"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-badadccf067c4601ac499f0f79933bde" source="id-039a45b639c242e0aaf0bad29e5457ae" target="id-fcc8fb61d38047f0af744d40b4211010" archimateRelationship="id-dae66c62512743d5aa11ef9425f32e68" name="write mart"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-62f21cc5513f45e59c19e886efb934ee" targetConnections="id-f11a35a3fc2442279c3f13b2f226ac98" archimateElement="id-3893ee31c46b49c58869da71b9b1e1f4">
-        <bounds x="1521" y="283" width="120" height="65"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-56550897f6d845d5b2b4e057be8336b8" source="id-62f21cc5513f45e59c19e886efb934ee" target="id-d53f6894931d4c3392165d2364ac1810" archimateRelationship="id-33168adfb56c4e09b9ac5489044ce841"/>
+      <child xsi:type="archimate:DiagramObject" id="id-0be3237bca9249a3a00537d34c166507" archimateElement="id-f4ec853096f84efdb05475eb2e40a455">
+        <bounds x="1100" y="40" width="190" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-fe7cb31776e44da9906ca69a47057642" source="id-0be3237bca9249a3a00537d34c166507" target="id-3f4e16df029740b8bdd75ee90ebc1703" archimateRelationship="id-6fdc6e15c62143068f3f6d643bb83815" name="Эпизоды и события пакетных проверок"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-bc92c4f754e4498d875e1d9269651cff" source="id-0be3237bca9249a3a00537d34c166507" target="id-34f2b81bd4344611b08cddc8019eb50b" archimateRelationship="id-bd5db5365d6a4c8b9392e49b4f4e14d4" name="Пакетные уведомления и дайджесты (по расписанию, не срочные)"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-5f40641518934996b447f963402fa71b" source="id-0be3237bca9249a3a00537d34c166507" target="id-63c877cdf3694271ae829236359b3e02" archimateRelationship="id-89dc30f7e8234cf2a445aaf2ef345700" name="read curated (пакетные проверки)"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-da2c2bb4c89748cf85fc73fc09410f0d" targetConnections="id-ea3338c16fa940859474742f428b02d9" archimateElement="id-789f1447848542bba363104f2c379d54">
-        <bounds x="1521" y="196" width="120" height="65"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-4c2df0d6f2ef42c6883f0789d10b8ce2" source="id-da2c2bb4c89748cf85fc73fc09410f0d" target="id-b35f1039864a4ecba28ff5f6ec939197" archimateRelationship="id-65369a93b73e4eeda792c3c5a757e289"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-c22ef75348e24050a80f1065135debdc" source="id-da2c2bb4c89748cf85fc73fc09410f0d" target="id-dd416d2a293148d693dfc6c04209c780" archimateRelationship="id-f9991a24c2fd41c7aaf311a4cf542c83"/>
+      <child xsi:type="archimate:DiagramObject" id="id-3f4e16df029740b8bdd75ee90ebc1703" archimateElement="id-8fbdf21c726a47fe94ccc44e5e37304a">
+        <bounds x="1100" y="160" width="170" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-bef30be7d1124f9baa66343ef7892cd5" source="id-3f4e16df029740b8bdd75ee90ebc1703" target="id-098046c2bf124b6fb8816501d1d47a02" archimateRelationship="id-dd8579e45c134a2ebfe94d349af02315" name="Отчёты и дашборды"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-c8707e1a1fc34879be90d6d5bdba0502" source="id-3f4e16df029740b8bdd75ee90ebc1703" target="id-fcc8fb61d38047f0af744d40b4211010" archimateRelationship="id-01dda1d5e903420a8f6f7595ef0c34cc" name="read mart"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-dd416d2a293148d693dfc6c04209c780" targetConnections="id-ebdc79283fa64eff8544d05cade5ae1e id-c22ef75348e24050a80f1065135debdc" archimateElement="id-c349f37ae5bc4c6cb61db6787e768462">
-        <bounds x="1704" y="106" width="120" height="65"/>
-        <sourceConnection xsi:type="archimate:Connection" id="id-1f8cb3054c84456a9da6d241d5fef9ef" source="id-dd416d2a293148d693dfc6c04209c780" target="id-f90258977dcc49dca156aca18ac50dc0" archimateRelationship="id-b2ea8408e8f946e1af60afd45674f1a2"/>
+      <child xsi:type="archimate:DiagramObject" id="id-f691e68510eb4dbbb4658ab6ea27bc6c" archimateElement="id-6674d33af023429bb4ebfeda683f1a14">
+        <bounds x="1320" y="160" width="170" height="65"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-6c7ba31c7caa4dd1a5af4a86a565acdf" source="id-f691e68510eb4dbbb4658ab6ea27bc6c" target="id-de68a1c6aa13483e8984c34901c98dc0" archimateRelationship="id-b825f16044534fe4b4f3539ad6ada44e" name="REST/JSON"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-4a78808194f74fc58f0f5a3b91284780" source="id-f691e68510eb4dbbb4658ab6ea27bc6c" target="id-fcc8fb61d38047f0af744d40b4211010" archimateRelationship="id-f23f44ca8a3a43c488933747010e9ff0" name="read mart"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-d53f6894931d4c3392165d2364ac1810" targetConnections="id-56550897f6d845d5b2b4e057be8336b8" archimateElement="id-9788f5008c5b4bd6bf2eee2d2c3e6324">
-        <bounds x="1798" y="283" width="120" height="65"/>
+      <child xsi:type="archimate:DiagramObject" id="id-098046c2bf124b6fb8816501d1d47a02" archimateElement="id-729ea3b3804e4cb8a4f3131997776aef">
+        <bounds x="1320" y="40" width="150" height="55"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-b35f1039864a4ecba28ff5f6ec939197" targetConnections="id-4c2df0d6f2ef42c6883f0789d10b8ce2" archimateElement="id-5e9cb6267bca4ad28c413809fdc150da">
-        <bounds x="1798" y="196" width="120" height="65"/>
+      <child xsi:type="archimate:DiagramObject" id="id-65cd4db921ed4d80a23a83277ba09a09" archimateElement="id-b1c6c597c0c041609d697ecaf457d255">
+        <bounds x="660" y="300" width="190" height="55"/>
       </child>
-      <child xsi:type="archimate:DiagramObject" id="id-f90258977dcc49dca156aca18ac50dc0" targetConnections="id-1f8cb3054c84456a9da6d241d5fef9ef" archimateElement="id-5fb9031975004c1c8de015e5a41d96a8">
-        <bounds x="1888" y="108" width="120" height="61"/>
+      <child xsi:type="archimate:DiagramObject" id="id-63c877cdf3694271ae829236359b3e02" archimateElement="id-1e694402e19940339243e1d4c76c1856">
+        <bounds x="880" y="300" width="190" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-fcc8fb61d38047f0af744d40b4211010" archimateElement="id-5bdf540ab216410ba09cdc8071ada898">
+        <bounds x="1100" y="300" width="190" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-de68a1c6aa13483e8984c34901c98dc0" archimateElement="id-13cbf608e3254e178099b83d7444570d">
+        <bounds x="1320" y="300" width="170" height="65"/>
       </child>
     </element>
   </folder>
